@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import type { NextPage } from 'next';
 import { useRouter } from 'next/router';
-import Header from '@organization/header/header'
 import Stack from '@mui/material/Stack';
 import Button from '@mui/material/Button';
 
