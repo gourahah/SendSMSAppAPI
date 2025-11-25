@@ -1,4 +1,4 @@
-# swahili
+# legid
 
 ## Usage
 
