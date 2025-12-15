@@ -1,4 +1,4 @@
-# coco
+# SendSMSAppAPI
 
 ## Usage
 
